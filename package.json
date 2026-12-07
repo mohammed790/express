@@ -1,0 +1,12 @@
+{
+  "name": "assignment-3",
+  "version": "1.0.0",
+  "description": "Assignment 3 - Node Internals, Express CRUD with fs, and LeetCode Bonus",
+  "main": "Part 2 - Express CRUD/server.js",
+  "scripts": {
+    "start": "node \"Part 2 - Express CRUD/server.js\""
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
